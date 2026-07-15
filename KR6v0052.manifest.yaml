@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6v0052/v1
 canonical_location: https://kanripo.org/bkk/KR6v0052/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛性問答
   identifiers:
@@ -21,9 +21,9 @@ editions:
 - short: ZW
 assets:
   parts:
-  - {seq: 1, filename: KR6v0052_001.yaml, hash: 'sha256:ecc7ddab433fd915caee4b91c69d2e8bf5d6e780620837ab7af52cac6bdc4f03'}
+  - {seq: 1, filename: KR6v0052_001.yaml, hash: 'sha256:559cc6213c22b51d9e0bd48a5e46ec99f05cf6bea914c1f9e8d21ae8588c72af'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6v0052_001.markers.yaml, hash: 'sha256:0f224ab2d882eadf353d71693196c0f99b23076a619a2631bedac2191fd8f3b5'}
+  - {seq: 1, role: markers, filename: assets/KR6v0052_001.markers.yaml, hash: 'sha256:894439e00b3fd83441f2e3947d11d542378d2a2695836b67ad7fedd73e06dc5c'}
 table_of_contents:
 - ref:
     seq: 1
@@ -55,4 +55,7 @@ table_of_contents:
   label: 錄文
   type: mulu
   level: 1
-hash: sha256:4f7576a0890da676cc3aeec12ae4c3041e372ffc17bbdc686c388313c0d26550
+hash: sha256:5658cde5e538a75c4cd033622afbba1f4382958996580e14b4ca5b43e574c00f
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
